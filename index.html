@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سيليكون | موسوعة الكمبيوتر العربية: القطع، أفضل الكروت والمعالجات، والتاريخ</title>
+<meta name="description" content="موسوعة عربية تفاعلية عن الكمبيوتر: شرح كل قطعة، أفضل كروت الشاشة والمعالجات في 2026، تجميعات مقترحة، وتاريخ الكمبيوتر من المعداد إلى الذكاء الاصطناعي.">
+<meta name="theme-color" content="#05070d">
+<meta property="og:title" content="سيليكون | موسوعة الكمبيوتر العربية">
+<meta property="og:description" content="كل شيء عن الكمبيوتر: القطع، أفضل الكروت والمعالجات، والتاريخ — بتصميم تفاعلي.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='4' width='24' height='24' rx='5' fill='%237c5cff'/%3E%3Crect x='10' y='10' width='12' height='12' rx='2' fill='%2305070d'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="boot" aria-hidden="true">
+  <div class="term"><div id="bootlines"></div><div class="bar"><i id="bootbar"></i></div></div>
+  <button class="skip" id="bootskip">تخطّي ←</button>
+</div>
+
+<canvas id="bgfx"></canvas>
+<div class="spot" id="spot"></div>
+<div id="progress"></div>
+<canvas id="confetti"></canvas>
+
+<header class="nav">
+  <a href="#top" class="logo"><span class="chip"><span>Si</span></span>سيليكون</a>
+  <ul id="menu">
+    <li><a href="#assemble">ركّب الجهاز</a></li>
+    <li><a href="#parts">القطع</a></li>
+    <li><a href="#gpus">كروت الشاشة</a></li>
+    <li><a href="#cpus">المعالجات</a></li>
+    <li><a href="#builds">تجميعات</a></li>
+    <li><a href="#history">التاريخ</a></li>
+    <li><a href="#quiz">اختبر نفسك</a></li>
+  </ul>
+  <button class="burger" id="burger" aria-label="القائمة">☰</button>
+</header>
+
+<main id="top">
+
+<!-- ======== الهيرو ======== -->
+<section class="hero" id="hero">
+  <div class="wrap">
+    <div>
+      <span class="kicker">SILICON · ENCYCLOPEDIA</span>
+      <h1>
+        <span class="w"><span>كل شيء</span></span> <span class="w"><span>عن</span></span><br>
+        <span class="w"><span class="grad">الكمبيوتر</span></span><br>
+        <span class="w"><span>من الداخل.</span></span>
+      </h1>
+      <p class="lead">رحلة تفاعلية داخل الآلة اللي غيّرت العالم: كيف تشتغل كل قطعة، وش أفضل كروت الشاشة والمعالجات اليوم، وكيف بدأت الحكاية من خرزات المعداد إلى رقائق الذكاء الاصطناعي.</p>
+      <div class="ctas">
+        <a href="#assemble" class="btn pri mag">ابدأ الرحلة ↓</a>
+        <a href="#gpus" class="btn ghost mag">أفضل كروت 2026</a>
+      </div>
+      <div class="typing" id="typing"></div>
+    </div>
+    <div class="stage3d" id="stage3d">
+      <div class="chip3d" id="chip3d">
+        <div class="layer glowp"></div>
+        <div class="layer ring"></div>
+        <div class="layer ring r2"></div>
+        <div class="layer base" id="heroChip"></div>
+        <div class="layer lift" style="opacity:.35;transform:translateZ(40px) scale(.62)"><svg viewBox="0 0 100 100" width="100%"><rect x="20" y="20" width="60" height="60" rx="6" fill="none" stroke="#00e5ff" stroke-width=".6"/><rect x="30" y="30" width="40" height="40" rx="4" fill="none" stroke="#7c5cff" stroke-width=".6"/></svg></div>
+      </div>
+      <span class="floaty" style="top:12%;right:4%"><b>92.2B</b> transistors</span>
+      <span class="floaty" style="bottom:20%;left:0;animation-delay:-2s"><b>5.6</b> GHz boost</span>
+      <span class="floaty" style="bottom:6%;right:14%;animation-delay:-4s"><b>208</b> MB cache</span>
+    </div>
+  </div>
+</section>
+
+<div class="marquee"><div class="track" id="marq"></div></div>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat glass rv"><div class="num"><span data-count="2300">0</span></div><div class="lbl">ترانزستور في أول معالج (1971)</div></div>
+    <div class="stat glass rv d1"><div class="num"><span data-count="92.2" data-dec="1">0</span><small>B</small></div><div class="lbl">مليار ترانزستور في RTX 5090</div></div>
+    <div class="stat glass rv d2"><div class="num"><span data-count="27">0</span><small>t</small></div><div class="lbl">طن وزن ENIAC في 1946</div></div>
+    <div class="stat glass rv d3"><div class="num"><span data-count="12000">0</span><small>MB/s</small></div><div class="lbl">سرعة أقراص NVMe Gen5</div></div>
+  </div>
+</div>
+
+<!-- ======== تركيب الجهاز ======== -->
+<section id="assemble">
+  <div class="sticky">
+    <div class="asm-text">
+      <span class="kicker">SCROLL TO BUILD</span>
+      <h2 class="ttl">ركّب جهازك <em>بالتمرير</em></h2>
+      <div class="asm-pct" id="asmPct">0%</div>
+      <div id="asmSteps"></div>
+    </div>
+    <div class="asm-stage" id="asmStage">
+      <div class="board" id="asmBoard"></div>
+      <div class="power" id="asmPower">[ SYSTEM OFF ]</div>
+    </div>
+  </div>
+</section>
+
+<!-- ======== القطع ======== -->
+<section id="parts">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">INSIDE THE MACHINE</span>
+      <h2 class="ttl">قطع الكمبيوتر <em>بالتفصيل</em></h2>
+      <p class="lead">اختر أي قطعة وشوف وش وظيفتها، وكيف تقرأ مواصفاتها، وتشبيه بسيط يقرّب لك الفكرة.</p>
+    </div>
+    <div class="ptabs rv" id="ptabs"></div>
+    <div class="pview" id="pview"></div>
+  </div>
+</section>
+
+<!-- ======== السرعة ======== -->
+<section id="speed">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">THE SPEED OF DATA</span>
+      <h2 class="ttl">رحلة البيانات: <em>من يمشي ومن يطير؟</em></h2>
+      <p class="lead">كم تأخذ البيانات لين توصل المعالج من كل مكان؟ الفرق مرعب. فعّل «المقياس البشري» وشوف لو كانت النانوثانية الوحدة ثانية كاملة.</p>
+    </div>
+    <div class="lat-toggle rv"><button class="chip-btn on" data-lt="real">الزمن الحقيقي</button><button class="chip-btn" data-lt="human">المقياس البشري</button></div>
+    <div class="lat glass rv" id="lat"></div>
+  </div>
+</section>
+
+<!-- ======== كروت الشاشة ======== -->
+<section id="gpus">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">BEST GPUs · <span id="upd1"></span></span>
+      <h2 class="ttl">أفضل <em>كروت الشاشة</em> اليوم</h2>
+      <p class="lead">ترشيحات مبنية على مراجعات أكبر المواقع التقنية العالمية. فلتر حسب دقة شاشتك أو الشركة.</p>
+    </div>
+    <div class="filters rv" id="gfil">
+      <button class="chip-btn on" data-f="all">الكل</button><button class="chip-btn" data-f="4k">4K</button><button class="chip-btn" data-f="1440">1440p</button><button class="chip-btn" data-f="1080">1080p</button>
+      <button class="chip-btn" data-f="nvidia">NVIDIA</button><button class="chip-btn" data-f="amd">AMD</button><button class="chip-btn" data-f="intel">Intel</button>
+    </div>
+    <div class="cards" id="gcards"></div>
+    <div class="note-box rv">⚠ الأسعار المذكورة هي <b>السعر الرسمي عند الإطلاق (MSRP)</b> بالدولار. في 2026 رفعت أزمة الذاكرة وطلب مراكز الذكاء الاصطناعي أسعار السوق كثيراً، وبعض الكروت تُباع بضعف سعرها الرسمي، فقارن قبل الشراء.</div>
+  </div>
+</section>
+
+<!-- ======== المعالجات ======== -->
+<section id="cpus">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">BEST CPUs · <span id="upd2"></span></span>
+      <h2 class="ttl">أفضل <em>المعالجات</em> اليوم</h2>
+      <p class="lead">من ملوك الألعاب بتقنية الكاش المكدّس، إلى وحوش الإنتاجية بعشرات الأنوية، إلى الخيارات الاقتصادية الذكية.</p>
+    </div>
+    <div class="filters rv" id="cfil"><button class="chip-btn on" data-f="all">الكل</button><button class="chip-btn" data-f="amd">AMD</button><button class="chip-btn" data-f="intel">Intel</button><button class="chip-btn" data-f="game">للألعاب</button><button class="chip-btn" data-f="work">للإنتاجية</button></div>
+    <div class="cards" id="ccards"></div>
+
+    <div class="compare glass rv">
+      <span class="kicker">HEAD TO HEAD</span>
+      <h3>قارن معالجين وجهاً لوجه</h3>
+      <p class="lead" style="font-size:16px">اختر أي معالجين، وشوف الفرق بالأرقام.</p>
+      <div class="cmp-sel"><select id="cmpA"></select><span class="vs">VS</span><select id="cmpB"></select></div>
+      <div id="cmpRows"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======== التجميعات ======== -->
+<section id="builds">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">BUILD GUIDE</span>
+      <h2 class="ttl">تجميعات <em>مقترحة</em> لكل ميزانية</h2>
+      <p class="lead">اختر هدفك، ونعطيك تركيبة متوازنة بدون عنق زجاجة.</p>
+    </div>
+    <div class="btabs rv" id="btabs"></div>
+    <div class="bview rv" id="bview"></div>
+  </div>
+</section>
+
+<!-- ======== التاريخ ======== -->
+<section id="history">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">A BRIEF HISTORY OF COMPUTING</span>
+      <h2 class="ttl">تاريخ الكمبيوتر: <em>من الخرزة إلى الذكاء</em></h2>
+      <p class="lead">أكثر من 4,500 سنة من محاولة الإنسان يخلّي الآلة تحسب عنه. مرّر واتبع الخط.</p>
+    </div>
+    <div class="eras rv" id="eras"></div>
+    <div class="tl" id="tl"><div class="spine"><i id="spine"></i></div></div>
+
+    <div class="moore glass rv" id="moore">
+      <span class="kicker">MOORE'S LAW</span>
+      <h3>قانون مور بالأرقام</h3>
+      <p class="lead" style="font-size:16px">عدد الترانزستورات في الشريحة الواحدة، بمقياس لوغاريتمي. كل خط أفقي يعني عشرة أضعاف ما تحته.</p>
+      <div id="mooreChart"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======== الاختبار ======== -->
+<section id="quiz">
+  <div class="wrap">
+    <div class="sec-head rv" style="text-align:center">
+      <span class="kicker">QUIZ</span>
+      <h2 class="ttl">اختبر <em>معلوماتك</em></h2>
+    </div>
+    <div class="quiz glass rv" id="quizBox"></div>
+  </div>
+</section>
+
+<!-- ======== المصطلحات ======== -->
+<section id="glossary">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="kicker">GLOSSARY</span>
+      <h2 class="ttl">قاموس <em>المصطلحات</em></h2>
+    </div>
+    <input class="gsearch rv" id="gsearch" placeholder="ابحث عن مصطلح… مثل: كاش، VRAM، تتبّع الأشعة">
+    <div class="gls" id="gls"></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a href="#top" class="logo"><span class="chip"><span>Si</span></span>سيليكون</a>
+      <p style="margin-top:12px">موسوعة عربية تفاعلية تشرح الكمبيوتر للجميع. الرسومات في الموقع مرسومة خصيصاً، والترشيحات محدّثة حتى <span id="upd3"></span> ومبنية على المراجعات المذكورة في المصادر.</p>
+    </div>
+    <div>
+      <h5>المصادر</h5>
+      <ul id="srcs"></ul>
+    </div>
+  </div>
+  <div class="credit">تصميم وتطوير <b>محمد حسين</b> · مصمم مواقع · <a href="https://github.com/Moh55md" target="_blank" rel="noopener">GitHub</a></div>
+</footer>
+
+<script src="js/art.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
